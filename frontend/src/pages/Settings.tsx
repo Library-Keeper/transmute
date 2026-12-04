@@ -125,6 +125,7 @@ const LANGUAGE_LABELS: Record<(typeof SUPPORTED_LANGUAGES)[number], string> = {
   es: 'Español',
   pl: 'Polski',
   pt: 'Português',
+  ru: "Русский",
   it: 'Italiano',
   da: 'Dansk',
   fr: 'Français',
